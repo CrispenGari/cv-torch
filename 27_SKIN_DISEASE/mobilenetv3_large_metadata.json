@@ -1,0 +1,28 @@
+{
+  "model_name": "mobilenetv3_large",
+  "input_name": "input",
+  "output_name": "logits",
+  "input_size": [
+    224,
+    224
+  ],
+  "num_classes": 6,
+  "class_names": [
+    "Infectious Skin Diseases",
+    "Eczema",
+    "Acne",
+    "Pigment Diseases",
+    "Benign Tumors",
+    "Malignant Tumors"
+  ],
+  "mean": [
+    0.6343107223510742,
+    0.4787940979003906,
+    0.4565085768699646
+  ],
+  "std": [
+    0.14746332168579102,
+    0.13941535353660583,
+    0.1415058672428131
+  ]
+}
